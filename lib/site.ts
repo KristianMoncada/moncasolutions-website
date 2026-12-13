@@ -7,14 +7,14 @@
 
 export const site = {
   name: "Monca Solutions",
-  url: "https://moncasolutions.com", // TODO: change once the domain is live
+  url: "https://moncasolutions-website.vercel.app/", // TODO: change once the domain is live
   tagline: "AI marketing, automation and web/app development for growing businesses.",
 
   // TODO: replace with your real business email
   email: "moncasolutionsco@gmail.com",
 
   // TODO: replace with your Calendly link (calendly.com → copy your event link)
-  calendlyUrl: "https://calendly.com/your-calendly-link/30min",
+  calendlyUrl: "https://calendly.com/moncasolutionsco/30min",
 };
 
 export type Service = {
