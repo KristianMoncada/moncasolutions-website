@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* Brand colors and fonts. Use them as bg-navy, text-volt, font-display, etc. */
+@theme {
+  --color-navy: #0b1b3a;
+  --color-navy-light: #13294f;
+  --color-navy-dark: #071229;
+  --color-volt: #c6ff00;
+  --color-volt-dim: #a8d900;
+  --color-slate-brand: #8a9bbd;
+
+  --font-display: var(--font-michroma), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  @apply bg-navy text-white antialiased;
+}
+
+::selection {
+  @apply bg-volt text-navy;
+}
+
+/* Faint grid used behind the hero */
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgb(198 255 0 / 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(198 255 0 / 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
