@@ -2,7 +2,7 @@
 
 The official website for **Monca Solutions**, an AI solutions agency helping local businesses and startups grow with:
 
-1. **AI Marketing** — Google & Meta ads, AI-written creative, review management
+1. **AI Marketing** — Google & Meta ads, creative, review management
 2. **AI Agents & Automation** — chatbots, lead follow-up, booking agents, workflow automation
 3. **Web & App Development** — business websites, custom web/mobile apps, hosting and maintenance
 
