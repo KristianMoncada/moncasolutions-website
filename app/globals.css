@@ -34,6 +34,23 @@ body {
   background-size: 48px 48px;
 }
 
+/* Text styling for the Privacy Policy and Terms pages */
+.legal-content {
+  @apply space-y-5 leading-relaxed text-white/85;
+}
+.legal-content h2 {
+  @apply pt-6 font-display text-lg text-white sm:text-xl;
+}
+.legal-content ul {
+  @apply list-disc space-y-2 pl-6 marker:text-volt;
+}
+.legal-content a {
+  @apply text-volt underline-offset-4 hover:underline;
+}
+.legal-content strong {
+  @apply font-semibold text-white;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
