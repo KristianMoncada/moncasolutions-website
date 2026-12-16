@@ -30,10 +30,10 @@ export const services: Service[] = [
     id: "marketing",
     title: "Marketing & Growth",
     summary:
-      "Ads that reach the right customers and a steady stream of 5-star reviews, run and improved with AI every week.",
+      "Ads, content and outreach that bring in new customers and help you get found online, tracked and improved every month.",
     points: [
       "Google & Meta ad campaigns",
-      "AI-written ad copy and creative testing",
+      "Outreach and lead generation",
       "Review requests, replies and monitoring",
       "Monthly results reports",
     ],
@@ -84,7 +84,7 @@ export const projects: Project[] = [
   {
     client: "Local Restaurant",
     industry: "Food & Hospitality",
-    service: "AI Marketing",
+    service: "Marketing & Growth",
     description:
       "Google Ads plus an automated review-request flow after every order.",
     result: "Case study coming soon",

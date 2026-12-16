@@ -20,7 +20,7 @@ export default function Hero() {
         </p>
 
         <h1 className="mx-auto mt-8 max-w-4xl font-display text-3xl leading-[1.25] sm:text-5xl sm:leading-[1.2]">
-          Grow faster with <span className="text-volt">AI</span> that works for
+          Grow faster with <span className="text-volt">systems</span> that work for
           your business.
         </h1>
 
