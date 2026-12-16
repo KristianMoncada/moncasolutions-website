@@ -16,7 +16,7 @@ export default function Hero() {
       <div className="relative mx-auto max-w-6xl px-5 pb-20 pt-20 text-center sm:pt-28">
         <p className="inline-flex items-center gap-2 rounded-full border border-volt/30 bg-volt/5 px-4 py-1.5 text-xs font-medium text-volt">
           <span className="h-1.5 w-1.5 rounded-full bg-volt" />
-          AI solutions for local businesses &amp; startups
+          Solutions for local businesses &amp; startups
         </p>
 
         <h1 className="mx-auto mt-8 max-w-4xl font-display text-3xl leading-[1.25] sm:text-5xl sm:leading-[1.2]">
@@ -25,8 +25,7 @@ export default function Hero() {
         </h1>
 
         <p className="mx-auto mt-6 max-w-2xl text-base text-slate-brand sm:text-lg">
-          More customers, better reviews and less busywork. We build AI-powered
-          marketing, chatbots, automations, websites and apps so you can focus on
+          More customers, better reviews and less busywork. We do marketing and build chatbots, automations, websites and apps so you can focus on
           running your business.
         </p>
 

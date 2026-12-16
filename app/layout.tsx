@@ -12,9 +12,9 @@ const michroma = Michroma({
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: `${site.name} | AI Marketing, Automation & Web Development`,
+  title: `${site.name} | Marketing, Automation & Web Development`,
   description:
-    "Monca Solutions helps local businesses and startups grow with AI marketing, AI agents and automation, and custom websites and apps.",
+    "Monca Solutions helps local businesses and startups grow with marketing, AI agents and automation, and custom websites and apps.",
   openGraph: {
     title: site.name,
     description: site.tagline,

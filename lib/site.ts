@@ -28,7 +28,7 @@ export type Service = {
 export const services: Service[] = [
   {
     id: "marketing",
-    title: "AI Marketing",
+    title: "Marketing & Growth",
     summary:
       "Ads that reach the right customers and a steady stream of 5-star reviews, run and improved with AI every week.",
     points: [
