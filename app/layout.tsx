@@ -3,6 +3,22 @@ import { Inter, Michroma } from "next/font/google";
 import { site } from "@/lib/site";
 import "./globals.css";
 
+import Script from "next/script";
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <body>
+        {children}
+        <Script
+          src="https://<your-railway-domain>/widget.js"
+          strategy="afterInteractive"
+        />
+      </body>
+    </html>
+  );
+}
+
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const michroma = Michroma({
   subsets: ["latin"],
