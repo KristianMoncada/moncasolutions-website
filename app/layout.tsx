@@ -11,7 +11,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         {children}
         <Script
-          src="https://<your-railway-domain>/widget.js"
+          src="https://moncasolutions-website-chat-assistant-production.up.railway.app/widget.js"
           strategy="afterInteractive"
         />
       </body>
