@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Michroma } from "next/font/google";
+import Script from "next/script";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -34,7 +35,14 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${inter.variable} ${michroma.variable}`}>
-      <body className="font-sans">{children}</body>
+      <body className="font-sans">
+        {children}
+        <Script
+          id="monca-chat-widget"
+          src="https://moncasolutions-website-chat-assistant-production.up.railway.app/widget.js"
+          strategy="afterInteractive"
+        />
+      </body>
     </html>
   );
 }
